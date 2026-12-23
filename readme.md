@@ -1,451 +1,446 @@
 
-<!-- ===================================================== -->
-<!--                 TARUN TOMAR | PROFILE                  -->
-<!-- ===================================================== -->
-
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=250&color=0:090014,35:241044,70:5425A8,100:9B5CFF&text=TARUN%20TOMAR&fontSize=58&fontColor=FFFFFF&fontAlignY=38&animation=fadeIn&desc=Machine%20Learning%20Engineer%20%7C%20AI%20Developer&descSize=17&descAlignY=58" width="100%" />
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=3000&pause=900&color=B794F6&center=true&vCenter=true&width=750&lines=Building+Intelligent+Systems;Machine+Learning+%7C+Deep+Learning;Computer+Vision+%7C+Artificial+Intelligence;Turning+Ideas+Into+Working+Projects" />
+<img width="100%" height="180" src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:09090F,35:21113F,70:49318B,100:111827&text=TARUN%20TOMAR&fontColor=FFFFFF&fontSize=55&fontAlignY=38&desc=Machine%20Learning%20%7C%20Artificial%20Intelligence%20%7C%20Data%20Science&descAlignY=60&descSize=15&animation=twinkling" alt="Tarun Tomar banner"/>
 
 <br/>
 
-<img src="https://img.shields.io/badge/FOCUS-MACHINE%20LEARNING-8B5CF6?style=for-the-badge&labelColor=100820"/>
-<img src="https://img.shields.io/badge/INTEREST-ARTIFICIAL%20INTELLIGENCE-A78BFA?style=for-the-badge&labelColor=100820"/>
-<img src="https://img.shields.io/badge/OPEN%20SOURCE-GSOC%202027-C4B5FD?style=for-the-badge&labelColor=100820"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2800&pause=900&color=C4A7FF&center=true&vCenter=true&width=750&lines=Yahallo+%7E+Welcome+to+my+GitHub+%E2%9C%A8;Machine+Learning+%7C+Deep+Learning;Building+AI-powered+systems;Geospatial+AI+%7C+Fraud+Intelligence;Open+Source+Contributor+%7C+GSoC+2027" alt="Animated introduction"/>
 
-<br/><br/>
+<br/>
 
-<img src="https://komarev.com/ghpvc/?username=Tarun11-ux-ui&label=PROFILE%20VIEWS&color=8B5CF6&style=for-the-badge" />
+<a href="https://github.com/Tarun11-ux-ui?tab=repositories">
+<img src="https://img.shields.io/badge/EXPLORE-MY%20REPOSITORIES-8B5CF6?style=for-the-badge&logo=github&logoColor=white" alt="Explore repositories"/>
+</a>
+
+<a href="https://github.com/Tarun11-ux-ui?tab=stars">
+<img src="https://img.shields.io/badge/MY-STARRED%20PROJECTS-C4A7FF?style=for-the-badge&logo=github&logoColor=black" alt="Starred projects"/>
+</a>
 
 </div>
 
 ---
-
-<!-- ABOUT ME -->
-
-<h2 align="center">◈ ABOUT ME</h2>
 
 <div align="center">
 
-<img align="right" width="210" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" />
+# ✦ About Me ✦
+
+*An ML enthusiast exploring the intersection of intelligence, engineering and creativity.*
 
 </div>
-
-```python
-class TarunTomar:
-
-    def __init__(self):
-        self.name = "Tarun Tomar"
-        self.role = "Machine Learning Engineer"
-        self.education = "B.Tech - Data Science"
-        self.institution = "ABES Institute of Technology"
-        self.interests = [
-            "Machine Learning",
-            "Deep Learning",
-            "Artificial Intelligence",
-            "Computer Vision",
-            "Data Science"
-        ]
-
-        self.current_focus = [
-            "Advanced ML Engineering",
-            "Open Source Contributions",
-            "GSoC 2027 Preparation"
-        ]
-
-    def say_hello(self):
-        return "Building intelligent systems, one project at a time."
-```
-
-I'm a Data Science undergraduate interested in building practical AI systems that solve real-world problems.
-
-My work focuses on machine learning, deep learning, computer vision, intelligent automation, and developing end-to-end applications.
-
-- Developing machine learning and AI-powered applications.
-- Exploring deep learning architectures and computer vision.
-- Working with Python, PyTorch, FastAPI, and modern development tools.
-- Contributing to open-source projects.
-- Preparing for Google Summer of Code 2027.
-
-<br clear="right"/>
-
----
-
-<!-- TECHNICAL SKILLS -->
-
-<h2 align="center">◈ TECHNICAL ARSENAL</h2>
-
-<h3 align="center">Programming Languages</h3>
-
-<p align="center">
-<img src="https://skillicons.dev/icons?i=python,c,cpp,js,html,css,sqlite&theme=dark" />
-</p>
-
-<h3 align="center">AI / Machine Learning</h3>
-
-<p align="center">
-<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv,sklearn&theme=dark" />
-</p>
-
-<p align="center">
-<img src="https://img.shields.io/badge/LightGBM-ML-9B5DE5?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/YOLO-Computer%20Vision-7B2CBF?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/NetworkX-Graph%20ML-6A4C93?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/MediaPipe-Vision-8B5CF6?style=for-the-badge"/>
-</p>
-
-<h3 align="center">Development & Tools</h3>
-
-<p align="center">
-<img src="https://skillicons.dev/icons?i=fastapi,flask,react,flutter,nodejs,git,github,vscode,docker&theme=dark" />
-</p>
-
-<p align="center">
-<img src="https://img.shields.io/badge/Jupyter-Notebook-F37626?style=for-the-badge&logo=jupyter&logoColor=white"/>
-<img src="https://img.shields.io/badge/Kaggle-Data%20Science-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white"/>
-<img src="https://img.shields.io/badge/Google%20Colab-Development-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white"/>
-<img src="https://img.shields.io/badge/Ollama-Local%20AI-FFFFFF?style=for-the-badge&logo=ollama&logoColor=black"/>
-</p>
-
----
-
-<!-- FEATURED PROJECTS -->
-
-<h2 align="center">◈ FEATURED PROJECTS</h2>
-
-<p align="center">
-<i>Engineering intelligent solutions through experimentation and implementation.</i>
-</p>
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="65%" valign="middle">
 
-<h3 align="center">🎭 Smart Attendance System</h3>
+### Hey, I'm Tarun Tomar! 👋
 
-<div align="center">
-<img src="https://placehold.co/600x300/120b20/a78bfa?text=SMART+ATTENDANCE+SYSTEM" width="100%" alt="Smart Attendance System"/>
-</div>
+I'm a developer focused on **Machine Learning, Artificial Intelligence and Data Science**.
 
-<p align="center">
-<strong>AI-Powered Face Recognition & Automated Attendance</strong>
-</p>
+I enjoy building intelligent systems that go beyond experiments — from data processing and model training to APIs, deployment and user-facing applications.
 
-<p align="center">
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white"/>
-<img src="https://img.shields.io/badge/YOLOv8-111F68?style=flat-square"/>
-</p>
+**My interests**
 
-An intelligent attendance automation system combining computer vision and deep learning.
+- 🧠 Machine Learning & Deep Learning
+- 🛰️ Geospatial AI & Satellite Imagery
+- 🔍 Fraud Detection & Graph Intelligence
+- 🤖 LLMs, RAG & AI Agents
+- 👁️ Computer Vision
+- ⚙️ Backend Engineering & Automation
 
-- MTCNN face detection
-- ArcFace face recognition
-- YOLOv8n object detection
-- ByteTrack multi-object tracking
-- Real-time webcam processing
-- Automated attendance workflow
+**Currently exploring**
 
-<p align="center">
-<a href="https://github.com/Tarun11-ux-ui?tab=repositories">
-<img src="https://img.shields.io/badge/Explore%20Project-8B5CF6?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-</p>
+- Google Summer of Code 2027
+- PyTorch-Ignite and scientific ML
+- Advanced deep-learning architectures
+- Production-oriented AI engineering
 
 </td>
+<td width="35%" align="center">
 
-<td width="50%" valign="top">
+<img width="230" src="https://github.com/Tarun11-ux-ui.png" alt="Tarun Tomar anime avatar"/>
 
-<h3 align="center">💸 Financial Crime Intelligence</h3>
+<br/><br/>
 
-<div align="center">
-<img src="https://placehold.co/600x300/120b20/a78bfa?text=FINANCIAL+CRIME+INTELLIGENCE" width="100%" alt="Financial Crime Intelligence"/>
-</div>
+<img src="https://img.shields.io/badge/ROLE-ML%20ENGINEER%20IN%20PROGRESS-8B5CF6?style=for-the-badge" alt="ML Engineer"/>
 
-<p align="center">
-<strong>Autonomous Financial Crime Detection Platform</strong>
-</p>
+<br/><br/>
 
-<p align="center">
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/LightGBM-9B5DE5?style=flat-square"/>
-<img src="https://img.shields.io/badge/NetworkX-6A4C93?style=flat-square"/>
-</p>
-
-A machine learning platform designed to detect suspicious financial activity using predictive modeling and graph intelligence.
-
-- LightGBM fraud classification
-- Transaction network analysis
-- Graph-based suspicious activity detection
-- Anomaly and suspicious-window analysis
-- Gradio interface
-- Local LLM integration
-
-<p align="center">
-<a href="https://github.com/Tarun11-ux-ui?tab=repositories">
-<img src="https://img.shields.io/badge/Explore%20Project-8B5CF6?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-</p>
-
-</td>
-</tr>
-
-<tr>
-<td width="50%" valign="top">
-
-<h3 align="center">🧠 NeuroSense</h3>
-
-<div align="center">
-<img src="https://placehold.co/600x300/120b20/a78bfa?text=NEUROSENSE+AI" width="100%" alt="NeuroSense"/>
-</div>
-
-<p align="center">
-<strong>Multimodal AI-Based Assessment System</strong>
-</p>
-
-<p align="center">
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/>
-<img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black"/>
-</p>
-
-An experimental multimodal assessment concept combining behavioral signals and AI-driven analysis.
-
-- Keystroke dynamics
-- Mouse movement analysis
-- Voice-based signals
-- Facial and gait-related signals
-- Reaction-time assessment
-- Multimodal data processing
-
-<p align="center">
-<a href="https://github.com/Tarun11-ux-ui?tab=repositories">
-<img src="https://img.shields.io/badge/Explore%20Project-8B5CF6?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-</p>
-
-</td>
-
-<td width="50%" valign="top">
-
-<h3 align="center">🛡️ NEXUS Shield</h3>
-
-<div align="center">
-<img src="https://placehold.co/600x300/120b20/a78bfa?text=NEXUS+SHIELD" width="100%" alt="NEXUS Shield"/>
-</div>
-
-<p align="center">
-<strong>Android Security & Intelligent OTP Protection</strong>
-</p>
-
-<p align="center">
-<img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white"/>
-<img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white"/>
-<img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white"/>
-</p>
-
-A mobile security project focused on intelligent notification classification and suspicious OTP activity detection.
-
-- OTP notification classification
-- Local burst detection
-- On-device security monitoring
-- Flutter-based alert interface
-- Local persistence
-- Automated security tests
-
-<p align="center">
-<a href="https://github.com/Tarun11-ux-ui?tab=repositories">
-<img src="https://img.shields.io/badge/Explore%20Project-8B5CF6?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-</p>
-
-</td>
-</tr>
-
-<tr>
-<td width="50%" valign="top">
-
-<h3 align="center">🧩 Memory.os</h3>
-
-<div align="center">
-<img src="https://placehold.co/600x300/120b20/a78bfa?text=MEMORY.OS" width="100%" alt="Memory.os"/>
-</div>
-
-<p align="center">
-<strong>Personal Memory & AI Experience</strong>
-</p>
-
-<p align="center">
-<img src="https://img.shields.io/badge/AI-8B5CF6?style=flat-square"/>
-<img src="https://img.shields.io/badge/Software%20Development-6A4C93?style=flat-square"/>
-</p>
-
-An AI-oriented project exploring persistent memory and personalized digital experiences.
-
-<p align="center">
-<a href="https://github.com/Tarun11-ux-ui/Memory.os">
-<img src="https://img.shields.io/badge/View%20Repository-8B5CF6?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-</p>
-
-</td>
-
-<td width="50%" valign="top">
-
-<h3 align="center">⚙️ InstaAutomation</h3>
-
-<div align="center">
-<img src="https://placehold.co/600x300/120b20/a78bfa?text=INSTA+AUTOMATION" width="100%" alt="InstaAutomation"/>
-</div>
-
-<p align="center">
-<strong>Workflow Automation & Personal AI Assistant</strong>
-</p>
-
-<p align="center">
-<img src="https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white"/>
-<img src="https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white"/>
-<img src="https://img.shields.io/badge/Automation-8B5CF6?style=flat-square"/>
-</p>
-
-An automation project exploring connected workflows and AI-assisted social media operations.
-
-- Workflow automation
-- Supabase integration
-- API-driven workflows
-- Personal automation infrastructure
-
-<p align="center">
-<a href="https://github.com/Tarun11-ux-ui?tab=repositories">
-<img src="https://img.shields.io/badge/Explore%20Project-8B5CF6?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-</p>
+<img src="https://komarev.com/ghpvc/?username=Tarun11-ux-ui&style=for-the-badge&color=8B5CF6&label=PROFILE+VIEWS" alt="Profile views"/>
 
 </td>
 </tr>
 </table>
 
-<p align="center">
+---
+
+<div align="center">
+
+# ✦ Featured Projects ✦
+
+*Some of the systems I'm building and experimenting with.*
+
+</div>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<div align="center">
+
+### 🛰️ BHU-DRISTI / GeoSR-AI
+
+<img src="https://img.shields.io/badge/PROJECT-GEOSPATIAL%20AI-2563EB?style=flat-square" alt="Geospatial AI"/>
+
+</div>
+
+**Deep Learning Based Satellite Image Super-Resolution**
+
+A geospatial AI project designed to enhance Sentinel-2 satellite imagery from 10m to 2.5m using ×4 super-resolution.
+
+**Key engineering components**
+
+- Sentinel-2 B02, B03, B04 and B08 bands.
+- Residual CNN super-resolution architecture.
+- Transformer and GAN experiments.
+- Large-scene tiled inference.
+- GeoTIFF generation with CRS and affine preservation.
+- NoData and valid-pixel handling.
+- PSNR, SAM and NDVI-based evaluation.
+- Uncertainty-aware output workflow.
+
+**Technology**
+
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
+<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch"/>
+<img src="https://img.shields.io/badge/Rasterio-3C873A?style=flat-square" alt="Rasterio"/>
+<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI"/>
+
+<a href="https://github.com/Tarun11-ux-ui/sih142ps_temp">↗ Explore GeoSR-AI</a>
+
+</td>
+<td width="50%" valign="top">
+
+<div align="center">
+
+### 🔍 Financial Crime Intelligence
+
+<img src="https://img.shields.io/badge/PROJECT-FRAUD%20INTELLIGENCE-DC2626?style=flat-square" alt="Fraud intelligence"/>
+
+</div>
+
+**Autonomous Financial Crime Intelligence Platform**
+
+An ML-powered financial crime analysis system that combines transaction-level prediction with graph-based intelligence.
+
+**Key engineering components**
+
+- Large-scale transaction data analysis.
+- LightGBM fraud classification.
+- Suspicious transaction-window detection.
+- NetworkX graph intelligence.
+- Connected-account risk analysis.
+- Explainable fraud decisions.
+- Investigator-focused case prioritization.
+- Local Ollama-powered AI assistant.
+
+**Technology**
+
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
+<img src="https://img.shields.io/badge/LightGBM-2E8B57?style=flat-square" alt="LightGBM"/>
+<img src="https://img.shields.io/badge/NetworkX-333333?style=flat-square" alt="NetworkX"/>
+<img src="https://img.shields.io/badge/Gradio-F97316?style=flat-square" alt="Gradio"/>
+<img src="https://img.shields.io/badge/Ollama-111111?style=flat-square&logo=ollama" alt="Ollama"/>
+
+<a href="https://github.com/Tarun11-ux-ui/Autonomous-Financial-Crime-Intelligence-Platform">↗ Explore Financial Crime AI</a>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<div align="center">
+
+### 🧠 NeuroSense
+
+<img src="https://img.shields.io/badge/PROJECT-MULTIMODAL%20AI-0891B2?style=flat-square" alt="Multimodal AI"/>
+
+</div>
+
+**Digital Motor & Cognitive Assessment Platform**
+
+A multimodal behavioral assessment concept that explores the use of digital signals for analytical assessment.
+
+**Key components**
+
+- Keystroke dynamics.
+- Mouse movement analysis.
+- Spiral drawing analysis.
+- Voice and speech features.
+- Gait and facial movement analysis.
+- Reaction-time measurements.
+- Behavioral telemetry.
+- Explainable assessment workflows.
+
+**Technology**
+
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python" alt="Python"/>
+<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi" alt="FastAPI"/>
+<img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react" alt="React"/>
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript" alt="TypeScript"/>
+
+<a href="https://github.com/Tarun11-ux-ui/NeuroSense">↗ Explore NeuroSense</a>
+
+</td>
+<td width="50%" valign="top">
+
+<div align="center">
+
+### ⚡ G0DM0D3
+
+<img src="https://img.shields.io/badge/PROJECT-AI%20INTERFACE-9333EA?style=flat-square" alt="AI interface"/>
+
+</div>
+
+**Multi-Model AI Interface**
+
+An AI application exploring unified interaction with different language models.
+
+**Key components**
+
+- AI-powered interface.
+- Prompt experimentation.
+- Multi-model workflow exploration.
+- Response comparison.
+- Modern web UI.
+
+**Technology**
+
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5" alt="HTML5"/>
+<img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3" alt="CSS3"/>
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript" alt="JavaScript"/>
+
+<a href="https://github.com/Tarun11-ux-ui/G0DM0D3">↗ Explore G0DM0D3</a>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<div align="center">
+
+### 🛡️ NEXUS Shield
+
+<img src="https://img.shields.io/badge/PROJECT-MOBILE%20SECURITY-16A34A?style=flat-square" alt="Mobile security"/>
+
+</div>
+
+**Android Notification & OTP Security**
+
+A mobile security system concept focused on detecting suspicious notification and OTP-related activity.
+
+**Planned components**
+
+- Kotlin notification classification.
+- Local burst detection.
+- Flutter alert interface.
+- Persistent event storage.
+- Automated tests.
+
+**Technology**
+
+<img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin" alt="Kotlin"/>
+<img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android" alt="Android"/>
+<img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter" alt="Flutter"/>
+
+</td>
+<td width="50%" valign="top">
+
+<div align="center">
+
+### 🤖 InstaAutomation
+
+<img src="https://img.shields.io/badge/PROJECT-WORKFLOW%20AUTOMATION-F97316?style=flat-square" alt="Automation"/>
+
+</div>
+
+**Personal Instagram Automation Assistant**
+
+An automation project exploring connected workflows and repetitive task management.
+
+**Key components**
+
+- n8n workflow automation.
+- Supabase integration.
+- API-driven workflows.
+- Lightweight backend architecture.
+- Social-media task automation.
+
+**Technology**
+
+<img src="https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n" alt="n8n"/>
+<img src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase" alt="Supabase"/>
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript" alt="JavaScript"/>
+
+<a href="https://github.com/Tarun11-ux-ui/InstaAutomation">↗ Explore InstaAutomation</a>
+
+</td>
+</tr>
+</table>
+
+<div align="center">
+
 <a href="https://github.com/Tarun11-ux-ui?tab=repositories">
-<img src="https://img.shields.io/badge/VIEW%20ALL%20PROJECTS-8B5CF6?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/EXPLORE%20ALL%20MY%20REPOSITORIES-8B5CF6?style=for-the-badge&logo=github&logoColor=white" alt="All repositories"/>
 </a>
-</p>
+
+</div>
 
 ---
 
-<!-- OPEN SOURCE -->
+<div align="center">
 
-<h2 align="center">◈ OPEN SOURCE JOURNEY</h2>
+# ✦ Technologies ✦
+
+*My current developer toolkit.*
+
+### Programming Languages
+
+<img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" alt="C"/>
+<img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++"/>
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/>
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5"/>
+<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3"/>
+
+### Machine Learning & Data Science
+
+<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch"/>
+<img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="Scikit-learn"/>
+<img src="https://img.shields.io/badge/LightGBM-2E8B57?style=for-the-badge" alt="LightGBM"/>
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas"/>
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"/>
+<img src="https://img.shields.io/badge/NetworkX-333333?style=for-the-badge" alt="NetworkX"/>
+
+### Backend & Frontend
+
+<img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI"/>
+<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React"/>
+<img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter"/>
+<img src="https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white" alt="Supabase"/>
+<img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite"/>
+
+### AI & Developer Tools
+
+<img src="https://img.shields.io/badge/Ollama-111111?style=for-the-badge&logo=ollama&logoColor=white" alt="Ollama"/>
+<img src="https://img.shields.io/badge/Gradio-F97316?style=for-the-badge&logo=gradio&logoColor=white" alt="Gradio"/>
+<img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter"/>
+<img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle"/>
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+
+</div>
+
+---
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/GOAL-Google%20Summer%20of%20Code%202027-8B5CF6?style=for-the-badge&logo=google&logoColor=white"/>
+# ✦ Open Source Journey ✦
+
+<img src="https://img.shields.io/badge/GOAL-Google%20Summer%20of%20Code%202027-8B5CF6?style=for-the-badge&logo=google&logoColor=white" alt="GSoC 2027"/>
+
+Currently exploring scientific computing and machine-learning codebases, learning their architecture and contributing focused fixes with tests.
+
+<table>
+<tr>
+<td align="center" width="33%">
+
+### PyTorch-Ignite
+
+<img width="110" src="https://avatars.githubusercontent.com/u/30632978?s=200&v=4" alt="PyTorch Ignite organization"/>
+
+Training engines, metrics and deep-learning workflows.
+
+<a href="https://github.com/pytorch/ignite">Repository ↗</a>
+
+</td>
+<td align="center" width="33%">
+
+### DeepLense
+
+<img width="110" src="https://avatars.githubusercontent.com/u/36593826?s=200&v=4" alt="ML4SCI organization"/>
+
+Machine learning for astrophysics and gravitational lensing.
+
+<a href="https://github.com/ML4SCI/DeepLense">Repository ↗</a>
+
+</td>
+<td align="center" width="33%">
+
+### DeepChem
+
+<img width="110" src="https://avatars.githubusercontent.com/u/12963066?s=200&v=4" alt="DeepChem organization"/>
+
+Scientific machine learning for chemistry and biology.
+
+<a href="https://github.com/deepchem/deepchem">Repository ↗</a>
+
+</td>
+</tr>
+</table>
+
+</div>
+
+---
+
+<div align="center">
+
+# ✦ GitHub Statistics ✦
+
+<img src="https://github-readme-stats.vercel.app/api?username=Tarun11-ux-ui&show_icons=true&hide_border=true&bg_color=0D1117&title_color=C4A7FF&icon_color=9B7BFF&text_color=E5E7EB&rank_icon=github" height="165" alt="GitHub statistics"/>
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Tarun11-ux-ui&layout=compact&hide_border=true&bg_color=0D1117&title_color=C4A7FF&text_color=E5E7EB" height="165" alt="Top languages"/>
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=Tarun11-ux-ui&theme=transparent&hide_border=true&background=0D1117&ring=9B7BFF&fire=F0ABFC&currStreakLabel=C4A7FF" width="90%" alt="GitHub streak"/>
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/PyTorch%20Ignite-Open%20Source-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white"/>
-<img src="https://img.shields.io/badge/ML4SCI-DeepLense-6A4C93?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/DeepChem-Machine%20Learning-8B5CF6?style=for-the-badge"/>
-
-</div>
-
-Currently exploring open-source contributions in machine learning, scientific computing, and deep learning ecosystems.
-
-- Investigating issues and existing implementations.
-- Working on Python and PyTorch codebases.
-- Improving testing, documentation, and implementation quality.
-- Learning collaborative development and contribution workflows.
-
----
-
-<!-- GITHUB STATISTICS -->
-
-<h2 align="center">◈ GITHUB STATISTICS</h2>
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Tarun11-ux-ui&show_icons=true&hide_border=true&bg_color=0D0618&title_color=B794F6&icon_color=9B5DE5&text_color=E9D5FF&ring_color=8B5CF6&include_all_commits=true" />
+<img src="https://ghchart.rshah.org/8B5CF6/Tarun11-ux-ui" alt="Tarun's GitHub contribution calendar" width="100%"/>
 
-<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=Tarun11-ux-ui&theme=midnight-purple&hide_border=true&background=0D0618&ring=8B5CF6&fire=B794F6&currStreakLabel=B794F6" />
+</div>
 
-<br/><br/>
 
-<img width="60%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Tarun11-ux-ui&layout=compact&hide_border=true&bg_color=0D0618&title_color=B794F6&text_color=E9D5FF&langs_count=8" />
+
+<div align="center">
+
+<img src="https://github-trophies.vercel.app/?username=Tarun11-ux-ui&theme=flat&no-frame=true&no-bg=true&row=1&column=6" alt="Tarun's GitHub trophies" width="100%"/>
+
+</div>
+
 
 </div>
 
 ---
 
-<!-- CONTRIBUTION GRAPH -->
-
-<h2 align="center">◈ CONTRIBUTION GRAPH</h2>
-
 <div align="center">
 
-<img src="https://ghchart.rshah.org/8B5CF6/Tarun11-ux-ui" width="100%" alt="Tarun's GitHub contribution graph"/>
-
-</div>
-
----
-
-<!-- TROPHIES -->
-
-<h2 align="center">◈ GITHUB TROPHIES</h2>
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=Tarun11-ux-ui&theme=discord&no-frame=true&no-bg=true&margin-w=8&column=4" width="100%" alt="GitHub Profile Trophies"/>
-
-</div>
-
----
-
-<!-- ACTIVITY GRAPH -->
-
-<h2 align="center">◈ CONTRIBUTION ACTIVITY</h2>
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Tarun11-ux-ui&bg_color=0D0618&color=B794F6&line=8B5CF6&point=FFFFFF&area=true&hide_border=true" width="100%" alt="GitHub Activity Graph"/>
-
-</div>
-
----
-
-<!-- CONNECT -->
-
-<h2 align="center">◈ CONNECT WITH ME</h2>
-
-<div align="center">
+# ✦ Connect With Me ✦
 
 <a href="https://github.com/Tarun11-ux-ui">
-<img src="https://img.shields.io/badge/GitHub-100820?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-<a href="https://www.linkedin.com/in/tarun-tomar-436a55316/">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-Tarun11--ux--ui-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
 </a>
 
 <br/><br/>
 
-<a href="https://github.com/Tarun11-ux-ui?tab=repositories">
-<img src="https://img.shields.io/badge/Explore%20My%20Work-8B5CF6?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
+<img width="190" src="https://github.com/Tarun11-ux-ui.png" alt="Tarun Tomar character avatar"/>
 
-</div>
+<br/>
 
----
+*“Dream. Build. Experiment. Repeat.”*
 
-<!-- FOOTER -->
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:9B5CFF,50:5425A8,100:090014&height=130&section=footer" width="100%"/>
-
-<h3>「 Building the future, one model at a time. 」</h3>
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=14&duration=3000&pause=1000&color=B794F6&center=true&vCenter=true&width=500&lines=Think.+Build.+Experiment.+Repeat.;Stay+curious.+Keep+creating." />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=140&section=footer&color=0:111827,35:49318b,70:21113f,100:09090f" alt="Purple anime-inspired footer"/>
 
 </div>
