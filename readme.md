@@ -88,6 +88,49 @@ I enjoy building intelligent systems that go beyond experiments — from data pr
 
 <div align="center">
 
+<td width="50%" valign="top">
+  <h3 align="center">🎭 Smart Attendance System</h3>
+
+  <div align="center">
+    <img
+      src="https://placehold.co/600x300/120b20/a78bfa?text=SMART+ATTENDANCE+SYSTEM"
+      width="100%"
+      alt="Smart Attendance System"
+    />
+  </div>
+
+  <p align="center">
+    <strong>AI-Powered Face Recognition & Automated Attendance</strong>
+  </p>
+
+  <p align="center">
+    <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+    <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white"/>
+    <img src="https://img.shields.io/badge/YOLOv8-111F68?style=for-the-badge"/>
+    <img src="https://img.shields.io/badge/Deep_Learning-8B5CF6?style=for-the-badge"/>
+  </p>
+
+  <p>
+    An intelligent attendance automation system combining computer vision
+    and deep learning for face detection, recognition, and multi-person tracking.
+  </p>
+
+  <ul>
+    <li>🔍 MTCNN-based face detection</li>
+    <li>🧠 ArcFace face recognition</li>
+    <li>🎯 YOLOv8n object detection</li>
+    <li>📍 ByteTrack multi-object tracking</li>
+    <li>📷 Real-time webcam processing</li>
+    <li>⚡ Automated attendance workflow</li>
+  </ul>
+
+  <p align="center">
+    <a href="https://github.com/Tarun11-ux-ui?tab=repositories">
+      <img src="https://img.shields.io/badge/Explore_Repositories-8B5CF6?style=for-the-badge&logo=github&logoColor=white"/>
+    </a>
+  </p>
+</td>
+
 ### 🔍 Financial Crime Intelligence
 
 <img src="https://img.shields.io/badge/PROJECT-FRAUD%20INTELLIGENCE-DC2626?style=flat-square" alt="Fraud intelligence"/>
