@@ -88,41 +88,6 @@ I enjoy building intelligent systems that go beyond experiments — from data pr
 
 <div align="center">
 
-### 🛰️ BHU-DRISTI / GeoSR-AI
-
-<img src="https://img.shields.io/badge/PROJECT-GEOSPATIAL%20AI-2563EB?style=flat-square" alt="Geospatial AI"/>
-
-</div>
-
-**Deep Learning Based Satellite Image Super-Resolution**
-
-A geospatial AI project designed to enhance Sentinel-2 satellite imagery from 10m to 2.5m using ×4 super-resolution.
-
-**Key engineering components**
-
-- Sentinel-2 B02, B03, B04 and B08 bands.
-- Residual CNN super-resolution architecture.
-- Transformer and GAN experiments.
-- Large-scene tiled inference.
-- GeoTIFF generation with CRS and affine preservation.
-- NoData and valid-pixel handling.
-- PSNR, SAM and NDVI-based evaluation.
-- Uncertainty-aware output workflow.
-
-**Technology**
-
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
-<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch"/>
-<img src="https://img.shields.io/badge/Rasterio-3C873A?style=flat-square" alt="Rasterio"/>
-<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI"/>
-
-<a href="https://github.com/Tarun11-ux-ui/sih142ps_temp">↗ Explore GeoSR-AI</a>
-
-</td>
-<td width="50%" valign="top">
-
-<div align="center">
-
 ### 🔍 Financial Crime Intelligence
 
 <img src="https://img.shields.io/badge/PROJECT-FRAUD%20INTELLIGENCE-DC2626?style=flat-square" alt="Fraud intelligence"/>
